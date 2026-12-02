@@ -42,8 +42,8 @@ undo/redo and extra primitives.
 ## Toolbox
 
 C · C++ · Python · JavaScript · Shell · Linux · POSIX (sockets, signals,
-threads, processes) · Embedded (Arduino · STM32 · nRF24 · I2C/SPI/UART) ·
-Docker · GTK4 · Qt/PySide6 · MiniLibX · ncurses · Git
+threads, processes) · Embedded (STM32 · nRF24) · Docker · MiniLibX · ncurses ·
+Git
 
 ## Contact
 
