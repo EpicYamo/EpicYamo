@@ -32,8 +32,10 @@ small companion bot.
 lexer, parser and executor with pipes, redirections, heredocs, quotes and
 environment handling.
 
-**[lonca](https://github.com/EpicYamo/lonca)** — a dedicated AI agent that builds
-Foundation-heritage mini-applications from verified data, using Lonca's SDK.
+**[lonca](https://github.com/EpicYamo/lonca)** — Lonca’s dedicated AI agent can 
+create Foundation-heritage mini-applications by listening to the requests of the 
+master; in this process, it utilizes verified data and builds the application using 
+Lonca’s software development kit (SDK).
 
 **[PrismRT](https://github.com/EpicYamo/PrismRT)** — a CPU ray tracer with a
 real-time scene editor: Phong lighting, XPM textures, bump mapping, gizmos,
