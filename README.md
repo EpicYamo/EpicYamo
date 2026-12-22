@@ -41,6 +41,11 @@ Lonca’s software development kit (SDK).
 real-time scene editor: Phong lighting, XPM textures, bump mapping, gizmos,
 undo/redo and extra primitives.
 
+### [Veyrwren-78](https://github.com/EpicYamo/Veyrwren-78)
+
+A 780 mm 3D-printable flying wing for analog FPV, with an optional pan-and-tilt
+camera, editable Blender files, and a documented wing-load study.
+
 ## Toolbox
 
 C · C++ · Python · JavaScript · Shell · Linux · POSIX (sockets, signals,
