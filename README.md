@@ -1,9 +1,5 @@
 # Arda Aycan
 
-I build software that talks directly to hardware. To figure out how my laptop
-controlled its keyboard lighting, I lit one key at a time and compared the USB
-traffic. That experiment became BetterRGB, a Windows application I wrote in C.
-
 I'm a software engineering student at 42, currently working on
 [ft_transcendence](https://github.com/EpicYamo/ft_transcendence), the final
 project of the common core. Outside the curriculum, I work on device protocols,
